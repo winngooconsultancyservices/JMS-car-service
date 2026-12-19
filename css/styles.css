@@ -69,6 +69,7 @@ html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
 }
 
 body {
@@ -76,7 +77,7 @@ body {
   color: var(--black);
   background-color: var(--white);
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body.no-scroll {
@@ -2747,7 +2748,47 @@ textarea.form-control {
 
 @media (max-width: 640px) {
   :root {
-    --header-height: 72px;
+    --header-height: 68px;
+    --container-pad: 1rem;
+  }
+
+  .navbar {
+    gap: 0.75rem;
+  }
+
+  .brand-logo {
+    gap: 0.55rem;
+  }
+
+  .brand-logo__img {
+    height: 42px;
+  }
+
+  .brand-logo__name {
+    font-size: 1.12rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-block: 3.25rem 3.5rem;
+  }
+
+  .hero__overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(15, 35, 74, 0.82) 0%,
+      rgba(15, 35, 74, 0.68) 55%,
+      rgba(15, 35, 74, 0.84) 100%
+    );
+  }
+
+  .hero__title {
+    font-size: clamp(1.95rem, 8.2vw, 2.5rem);
+  }
+
+  .hero__subtitle {
+    font-size: 0.96rem;
+    margin-bottom: 1.65rem;
   }
 
   .hero__metrics,
@@ -2762,6 +2803,19 @@ textarea.form-control {
     grid-template-columns: 1fr;
   }
 
+  .stats-strip.stats-strip--inline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+
+  .hero__metrics {
+    margin-top: 2rem;
+  }
+
+  .hero__metric {
+    padding: 0.85rem 1rem;
+  }
+
   .hero__actions {
     flex-direction: column;
     align-items: stretch;
@@ -2769,14 +2823,84 @@ textarea.form-control {
 
   .hero__actions .btn {
     width: 100%;
+    justify-content: center;
+  }
+
+  .services-quote-split__right {
+    padding: 1.35rem 1.25rem;
+  }
+
+  .services-quote-split__action .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .section-header--split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .reviews-track .testimonial-card {
+    flex: 0 0 min(82vw, 315px);
+  }
+
+  .gallery-card {
+    flex: 0 0 min(78vw, 305px);
+  }
+
+  .page-hero--services {
+    min-height: clamp(360px, 52vh, 440px);
+    padding-block: 3.5rem;
+  }
+
+  .page-hero--services .container {
+    padding-left: var(--container-pad);
+  }
+
+  .about-hero__content {
+    padding: 2.5rem var(--container-pad) 1rem;
+  }
+
+  .about-hero__visual {
+    padding: 1.75rem 0 1.75rem var(--container-pad);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+  }
+
+  .contact-form-card,
+  .hours-card {
+    padding: 1.45rem 1.2rem;
+  }
+
+  .map-card__frame {
+    height: 260px;
+  }
+
+  .hours-list li {
+    flex-wrap: wrap;
+    gap: 0.35rem 0.75rem;
+  }
+
+  .cta-band {
+    padding: 2rem 1.35rem;
+    gap: 1.35rem;
   }
 
   .cta-band__actions {
+    flex-direction: column;
     width: 100%;
   }
 
   .cta-band__actions .btn {
-    flex: 1;
-    min-width: 180px;
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+  }
+
+  .footer-bottom__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
   }
 }

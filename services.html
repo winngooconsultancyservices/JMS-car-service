@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | JMS Car Service – Palavakkam, Chennai</title>
+  <meta name="description" content="Explore all automobile services at JMS Car Service, Palavakkam, Chennai: Multi-Brand Car Service, Tinkering &amp; Painting, Car Interior Cleaning, General Maintenance, Engine Service, and Car AC Service.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/jms-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="JMS Car Service Home">
+        <span class="brand-logo__mark">
+          <img src="assets/images/jms-logo.svg" alt="JMS Car Service Logo" class="brand-logo__img" width="114" height="56">
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">JMS <span>Car Service</span></span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="services.html" class="nav-link active" aria-current="page">Services</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking>
+          Book a Service
+          <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Mobile Navigation">
+      <div>
+        <div class="mobile-drawer__top">
+          <span class="brand-logo">
+            <span class="brand-logo__mark">
+              <img src="assets/images/jms-logo.svg" alt="JMS Car Service Logo" class="brand-logo__img" width="89" height="44">
+            </span>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name">JMS <span>Car Service</span></span>
+            </span>
+          </span>
+          <button type="button" class="mobile-drawer__close" data-drawer-close aria-label="Close menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <nav class="mobile-drawer__nav" aria-label="Mobile Primary Navigation">
+          <a href="index.html" class="mobile-drawer__link">Home</a>
+          <a href="about.html" class="mobile-drawer__link">About Us</a>
+          <a href="services.html" class="mobile-drawer__link active">Services</a>
+          <a href="contact.html" class="mobile-drawer__link">Contact Us</a>
+        </nav>
+      </div>
+      <div class="mobile-drawer__footer">
+        <button type="button" class="btn btn-primary" data-open-booking>Book a Service</button>
+        <div class="mobile-drawer__meta">
+          <strong>Call Desk: <a href="tel:+919962789359">+91 99627 89359</a></strong>
+          <span>ECR, Palavakkam, Chennai – 600041</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero page-hero--services">
+      <div class="page-hero__bg" aria-hidden="true">
+        <img src="assets/images/services-hero.jpg" alt="" loading="eager">
+      </div>
+      <div class="container">
+        <div class="page-hero__inner page-hero__inner--left">
+          <h1 class="page-hero__title">Complete Multi-Brand Automotive Services</h1>
+          <p class="page-hero__desc">
+            Engineered maintenance, bodywork perfection, interior hygiene, and climate-control care—performed with genuine parts and transparent upfront estimates in Palavakkam, Chennai.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Workshop & Specialty Services -->
+    <section class="section" id="additional-services">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">All Workshop Solutions</span>
+          <h2 class="section-title">More Specialized Automotive Services</h2>
+          <p class="section-subtitle">
+            From mechanical repairs, denting, painting, and water wash to accessories fitting, pre-purchase inspections, emergency towing, and roadside breakdown support.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. Mechanical Service -->
+          <article class="service-card reveal" id="mechanical-service">
+            <div class="service-card__media">
+              <img src="assets/images/service-mechanical.jpg" alt="Mechanical Service - General Service and All Mechanical Repairs" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Mechanical Service</h3>
+              <p class="service-card__desc">
+                <strong>General Service &amp; All Mechanical Repairs.</strong> Complete diagnostic troubleshooting and mechanical repair for everyday wear, steering, gearbox, exhaust, and electrical systems across vintage and modern cars.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Mechanical Service">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Mechanical Maintenance -->
+          <article class="service-card reveal reveal-delay-1" id="mechanical-maintenance">
+            <div class="service-card__media">
+              <img src="assets/images/service-mechanical-maintenance.jpg" alt="Mechanical Maintenance - Engine, Clutch, Brake and Suspension Works" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Mechanical Maintenance</h3>
+              <p class="service-card__desc">
+                <strong>Engine, Clutch, Brake &amp; Suspension Works.</strong> Precision overhaul and preventive maintenance for clutch plates, shock absorbers, brake pads &amp; rotors, lower arms, and core engine assemblies for smooth, safe handling.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Mechanical Maintenance">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. Denting Service -->
+          <article class="service-card reveal reveal-delay-2" id="denting-service">
+            <div class="service-card__media">
+              <img src="assets/images/service-denting.jpg" alt="Denting Service - Accident and Body Repair Works" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Denting Service</h3>
+              <p class="service-card__desc">
+                <strong>Accident &amp; Body Repair Works.</strong> Expert structural straightening, panel reshaping, bumper restoration, and precision dent removal to bring accident-damaged vehicles back to original factory body lines.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Denting Service">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Painting Service -->
+          <article class="service-card reveal" id="painting-service">
+            <div class="service-card__media">
+              <img src="assets/images/service-painting.jpg" alt="Painting Service - Full Body and Panel Painting" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Painting Service</h3>
+              <p class="service-card__desc">
+                <strong>Full Body &amp; Panel Painting.</strong> Computerized color matching, anti-corrosion primer layers, and UV-resistant clear coat finishing for single-panel touch-ups or complete full-body repaints with showroom gloss.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Painting Service">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Water Wash -->
+          <article class="service-card reveal reveal-delay-1" id="water-wash">
+            <div class="service-card__media">
+              <img src="assets/images/service-water-wash.jpg" alt="Water Wash - Car Washing and Cleaning" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Water Wash</h3>
+              <p class="service-card__desc">
+                <strong>Car Washing &amp; Cleaning.</strong> High-pressure foam wash, underbody grime flushing, wheel &amp; arch cleaning, and streak-free microfiber drying to protect your car's paint from Chennai's coastal salt and dust.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Water Wash">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Car Towing -->
+          <article class="service-card reveal reveal-delay-2" id="car-towing">
+            <div class="service-card__media">
+              <img src="assets/images/service-towing.jpg" alt="Car Towing - Breakdown and Emergency Towing Assistance" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Car Towing</h3>
+              <p class="service-card__desc">
+                <strong>Breakdown &amp; Emergency Towing Assistance.</strong> Fast, damage-free flatbed and wheel-lift towing recovery across Palavakkam, ECR, OMR, and Chennai to safely transport your car straight to our workshop.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Car Towing">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 7. Car Accessories -->
+          <article class="service-card reveal" id="car-accessories">
+            <div class="service-card__media">
+              <img src="assets/images/service-accessories.jpg" alt="Car Accessories - Accessories Sales and Fitting" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Car Accessories</h3>
+              <p class="service-card__desc">
+                <strong>Accessories Sales &amp; Fitting.</strong> Quality car seat covers, floor mats, reverse cameras, Android infotainment screens, LED headlights, dashcams, and styling upgrades fitted cleanly without wire-cutting.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Car Accessories">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 8. Breakdown Assistance -->
+          <article class="service-card reveal reveal-delay-1" id="breakdown-assistance">
+            <div class="service-card__media">
+              <img src="assets/images/service-breakdown.jpg" alt="Breakdown Assistance - Roadside Support" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Breakdown Assistance</h3>
+              <p class="service-card__desc">
+                <strong>Roadside Support.</strong> Prompt on-spot emergency help for dead battery jump-starts, flat tire changes, overheating, fuse/electrical faults, and unexpected stalls so you're never stranded on the road.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Breakdown Assistance">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 9. General Car Care -->
+          <article class="service-card reveal reveal-delay-2" id="general-car-care">
+            <div class="service-card__media">
+              <img src="assets/images/service-general-care.jpg" alt="General Car Care - Complete Vehicle Maintenance" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">General Car Care</h3>
+              <p class="service-card__desc">
+                <strong>Complete Vehicle Maintenance.</strong> End-to-end periodic care covering engine oil, filters, coolants, wipers, battery health, lights, and safety checks to preserve long-term performance and resale value.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="General Car Care">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 10. Pre-Purchase Car Inspection -->
+          <article class="service-card reveal" id="pre-purchase-inspection">
+            <div class="service-card__media">
+              <img src="assets/images/service-pre-purchase.jpg" alt="JMS Car Service - Pre-Purchase Car Inspection" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Pre-Purchase Car Inspection</h3>
+              <p class="service-card__desc">
+                <strong>Buy Used Cars With Complete Confidence.</strong> Thorough multi-point inspection of engine health, OBD fault history, flood or accident signs, repainted panels, suspension, AC cooling, and road-test evaluation before you buy.
+              </p>
+              <button type="button" class="service-card__link" data-open-booking data-service="Pre-Purchase Car Inspection">
+                Book This Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Every Generation of Cars Highlight Band -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--light">JMS Car Service</span>
+          <h2 class="section-title text-white">From Vintage Classics to Modern Cars &ndash; We Service Them All!</h2>
+          <p class="section-subtitle section-subtitle--light">
+            Expert Care for Every Generation of Cars. Old or New, Your Car Is Our Responsibility.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="why-mini reveal" style="padding: 1.75rem;">
+            <div class="why-mini__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3 class="why-mini__title">Every Generation of Cars, One Trusted Service &ndash; JMS</h3>
+            <p class="why-mini__desc">Decades of hands-on mechanical skill paired with modern multi-brand diagnostics under one roof in Palavakkam.</p>
+          </div>
+
+          <div class="why-mini reveal reveal-delay-1" style="padding: 1.75rem;">
+            <div class="why-mini__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="why-mini__title">Classic Cars to Latest Models &ndash; We Care for All</h3>
+            <p class="why-mini__desc">Whether restoring a cherished vintage sedan or servicing a brand-new SUV, every vehicle receives meticulous attention.</p>
+          </div>
+
+          <div class="why-mini reveal reveal-delay-2" style="padding: 1.75rem;">
+            <div class="why-mini__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="why-mini__title">Your Car, Our Care &ndash; From Vintage to Future</h3>
+            <p class="why-mini__desc">Reliable workmanship, genuine spares, and honest advice built to keep every generation running smoothly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Common Questions</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Quick answers about our multi-brand servicing process, parts quality, and booking at our Palavakkam workshop.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              Which car brands do you service at JMS Car Service?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__content">
+                We service virtually all passenger car brands in Chennai, including Maruti Suzuki, Hyundai, Honda, Toyota, Tata, Mahindra, Kia, Volkswagen, Škoda, MG, Ford, Renault, Nissan, as well as premium European models like Mercedes-Benz, BMW, and Audi.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              Do I receive an estimate before repair work begins?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__content">
+                Yes. Every vehicle goes through an upfront inspection, after which our service advisor shares a clear, itemized estimate. No additional parts or labor are added without your explicit approval.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              Do you use genuine spare parts and manufacturer-recommended oils?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__content">
+                Absolutely. We use genuine OEM/OES spare parts and viscosity-matched synthetic or semi-synthetic oils tailored specifically to your vehicle's engine specifications.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              How do you ensure exact paint matching for tinkering and painting?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__content">
+                We match your car's factory paint code using computerized color mixing, adjust subtly for existing panel aging when required, and apply multi-layer primer, basecoat, and UV-resistant clear coat for a uniform gloss.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              How long does a periodic car service or AC service take?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__content">
+                Most routine periodic services, general maintenance, interior cleanings, and standard AC services are completed within the same day when booked in advance. Multi-panel tinkering and painting timelines depend on the extent of bodywork and curing requirements.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-band__copy">
+            <span class="eyebrow eyebrow--light">Need Advice?</span>
+            <h2 class="cta-band__title">Not Sure Which Service Your Car Needs?</h2>
+            <p class="cta-band__desc">
+              Drop by our Palavakkam workshop or call our advisor desk for an honest diagnostic inspection and recommendation.
+            </p>
+          </div>
+          <div class="cta-band__actions">
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking>Book an Inspection</button>
+            <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div>
+        <a href="index.html" class="brand-logo brand-logo--light">
+          <span class="brand-logo__mark">
+            <img src="assets/images/jms-logo.svg" alt="JMS Car Service Logo" class="brand-logo__img" width="114" height="56">
+          </span>
+          <span class="brand-logo__text">
+            <span class="brand-logo__name">JMS <span>Car Service</span></span>
+          </span>
+        </a>
+        <p class="footer-about__desc">
+          Your trusted multi-brand automobile service, maintenance, tinkering, and painting center on East Coast Road, Palavakkam, Chennai.
+        </p>
+        <div class="footer-socials" aria-label="Quick Contact Actions">
+          <a href="tel:+919962789359" class="footer-social" aria-label="Call JMS Car Service">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=service@jmscarservice.in&amp;su=Car%20Service%20Enquiry%20-%20JMS%20Car%20Service" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Email JMS Car Service via Gmail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#" data-open-booking>Book a Service</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Our Services</h3>
+        <ul class="footer-links">
+          <li><a href="#mechanical-service">Mechanical Service</a></li>
+          <li><a href="#mechanical-maintenance">Mechanical Maintenance</a></li>
+          <li><a href="#denting-service">Denting Service</a></li>
+          <li><a href="#painting-service">Painting Service</a></li>
+          <li><a href="#water-wash">Water Wash</a></li>
+          <li><a href="#pre-purchase-inspection">Pre-Purchase Inspection</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Visit Workshop</h3>
+        <ul class="footer-contact">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>East Coast Road (ECR), Palavakkam, Chennai – 600041, Tamil Nadu</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+919962789359">+91 99627 89359</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=service@jmscarservice.in&amp;su=Car%20Service%20Enquiry%20-%20JMS%20Car%20Service" target="_blank" rel="noopener noreferrer">service@jmscarservice.in</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Mon – Sat: 8:30 AM – 7:30 PM<br>Sun: 9:30 AM – 2:00 PM</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <span>&copy; 2026 JMS Car Service, Palavakkam, Chennai. All rights reserved.</span>
+        <div class="footer-bottom__links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Book a Service Modal -->
+  <div class="modal" id="bookingModal" aria-hidden="true" role="dialog" aria-labelledby="bookingModalTitle">
+    <div class="modal__backdrop" data-close-booking></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <div>
+          <h2 class="modal__title" id="bookingModalTitle">Book a Car Service</h2>
+          <p class="modal__subtitle">JMS Car Service &bull; Palavakkam, Chennai</p>
+        </div>
+        <button type="button" class="modal__close" data-close-booking aria-label="Close booking dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <form id="modalBookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="modalName">Full Name <span>*</span></label>
+              <input class="form-control" id="modalName" name="name" type="text" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modalPhone">Phone Number <span>*</span></label>
+              <input class="form-control" id="modalPhone" name="phone" type="tel" placeholder="+91 98XXX XXXXX" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modalVehicle">Car Make &amp; Model</label>
+              <input class="form-control" id="modalVehicle" name="vehicle" type="text" placeholder="e.g., Hyundai Creta, Honda City">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modalDate">Preferred Date</label>
+              <input class="form-control" id="modalDate" name="date" type="date">
+            </div>
+            <div class="form-group form-group--full">
+              <label class="form-label" for="modalService">Select Service <span>*</span></label>
+              <select class="form-control" id="modalService" name="service" required>
+                <option value="">Choose a service...</option>
+                <option value="Multi-Brand Car Service">Multi-Brand Car Service</option>
+                <option value="Tinkering & Painting">Tinkering &amp; Painting</option>
+                <option value="Car Interior Cleaning">Car Interior Cleaning</option>
+                <option value="General Car Maintenance">General Car Maintenance</option>
+                <option value="Engine Service">Engine Service</option>
+                <option value="Car AC Service">Car AC Service</option>
+                <option value="Mechanical Service">Mechanical Service</option>
+                <option value="Mechanical Maintenance">Mechanical Maintenance</option>
+                <option value="Denting Service">Denting Service</option>
+                <option value="Painting Service">Painting Service</option>
+                <option value="Water Wash">Water Wash</option>
+                <option value="Car Towing">Car Towing</option>
+                <option value="Car Accessories">Car Accessories</option>
+                <option value="Breakdown Assistance">Breakdown Assistance</option>
+                <option value="General Car Care">General Car Care</option>
+                <option value="Pre-Purchase Car Inspection">Pre-Purchase Car Inspection</option>
+              </select>
+            </div>
+            <div class="form-group form-group--full">
+              <label class="form-label" for="modalNotes">Additional Notes</label>
+              <textarea class="form-control" id="modalNotes" name="notes" rows="3" placeholder="Tell us about any specific issue, noise, or requirement..."></textarea>
+            </div>
+            <div class="form-group form-group--full">
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                Confirm Service Request
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

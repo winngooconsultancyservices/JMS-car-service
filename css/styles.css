@@ -1085,7 +1085,7 @@ h1, h2, h3, h4, h5 {
 
   .about-hero__content {
     max-width: 100%;
-    padding: 2.15rem var(--container-pad) 0.5rem;
+    padding: 2.5rem var(--container-pad) 2.5rem;
   }
 
   .about-hero__eyebrow {
@@ -1111,24 +1111,7 @@ h1, h2, h3, h4, h5 {
   }
 
   .about-hero__visual {
-    background: linear-gradient(145deg, #173163 0%, #0F234A 58%, #0A1936 100%);
-    padding: 1.4rem 0 1.4rem 1.25rem;
-    border-top-left-radius: 28px;
-    border-top-right-radius: 28px;
-    overflow: hidden;
-  }
-
-  .about-hero__visual--edge {
-    min-height: auto;
-  }
-
-  .about-hero__visual--edge img {
-    position: static;
-    transform: none;
-    width: min(86vw, 390px);
-    max-width: 100%;
-    margin-left: auto;
-    margin-right: 0;
+    display: none;
   }
 
   .about-hero__pill--tr {
@@ -2850,17 +2833,11 @@ textarea.form-control {
   }
 
   .about-hero__content {
-    padding: 1.85rem var(--container-pad) 0.4rem;
+    padding: 2.25rem var(--container-pad) 2.25rem;
   }
 
   .about-hero__visual {
-    padding: 1.25rem 0 1.25rem 1rem;
-    border-top-left-radius: 24px;
-    border-top-right-radius: 24px;
-  }
-
-  .about-hero__visual--edge img {
-    width: min(86vw, 350px);
+    display: none;
   }
 
   .hero__metrics,

@@ -887,20 +887,24 @@ h1, h2, h3, h4, h5 {
 
 @media (max-width: 900px) {
   .page-hero--services {
-    min-height: clamp(500px, 68vh, 620px);
+    min-height: clamp(480px, 64vh, 580px);
+    align-items: flex-start;
+    padding-top: 2.5rem;
+    padding-bottom: 9rem;
   }
 
   .page-hero__bg img {
-    object-position: 68% 46%;
+    object-position: 70% 60%;
   }
 
   .page-hero--services::before {
     background:
       linear-gradient(
         180deg,
-        rgba(15, 35, 74, 0.78) 0%,
-        rgba(15, 35, 74, 0.56) 55%,
-        rgba(15, 35, 74, 0.72) 100%
+        rgba(15, 35, 74, 0.86) 0%,
+        rgba(15, 35, 74, 0.6) 44%,
+        rgba(15, 35, 74, 0.16) 76%,
+        rgba(15, 35, 74, 0.24) 100%
       );
   }
 
@@ -2835,8 +2839,10 @@ textarea.form-control {
   }
 
   .page-hero--services {
-    min-height: clamp(320px, 46vh, 410px);
-    padding-block: 2.75rem;
+    min-height: clamp(460px, 64vh, 550px);
+    align-items: flex-start;
+    padding-top: 1.85rem;
+    padding-bottom: 10.5rem;
   }
 
   .page-hero--services .container {

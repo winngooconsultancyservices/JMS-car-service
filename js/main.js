@@ -443,4 +443,25 @@
     speedPxPerSec: 52,
     copies: 3
   });
+
+  /* ------------------------------------------------------------------------
+     9. Prevent Mobile Browser "Touch to Search" Google Redirects on Plain Text
+     ------------------------------------------------------------------------ */
+  const isTouchOrMobile = () =>
+    window.matchMedia('(hover: none) and (pointer: coarse)').matches || window.innerWidth <= 920;
+
+  const INTERACTIVE_SELECTOR =
+    'a, button, input, select, textarea, label, option, summary, iframe, [role="button"], [data-open-booking], [data-faq-trigger]';
+
+  document.addEventListener('click', (e) => {
+    if (!isTouchOrMobile()) return;
+    if (e.target && e.target.closest && e.target.closest(INTERACTIVE_SELECTOR)) return;
+
+    // Suppress Chromium Android Contextual Search ("Touch to Search") on plain text taps
+    e.preventDefault();
+    const sel = window.getSelection ? window.getSelection() : null;
+    if (sel && sel.rangeCount > 0) {
+      sel.removeAllRanges();
+    }
+  });
 })();

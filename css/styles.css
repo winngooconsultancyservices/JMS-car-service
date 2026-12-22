@@ -403,8 +403,8 @@ h1, h2, h3, h4, h5 {
 .brand-logo--light .brand-logo__img {
   height: 56px;
   background-color: var(--white);
-  padding: 3px;
-  border-radius: 50%;
+  padding: 4px 10px;
+  border-radius: 999px;
 }
 
 .brand-logo__text {

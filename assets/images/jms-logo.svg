@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="4 22 1766 771" width="1766" height="771" role="img" aria-label="JMS Car Service Logo">
-  <!-- Outer Royal Navy Oval -->
-  <ellipse cx="885.5" cy="407.5" rx="792.5" ry="377.5" fill="#011078"/>
-  <!-- White Separator Oval -->
-  <ellipse cx="885.5" cy="407.5" rx="765" ry="349.5" fill="#FFFFFF"/>
-  <!-- Inner Forest Green Oval -->
-  <ellipse cx="885.5" cy="407.5" rx="744" ry="330" fill="#057626"/>
-  <!-- Clean White Interior -->
-  <ellipse cx="885.5" cy="407.5" rx="716.5" ry="302" fill="#FFFFFF"/>
-  <!-- White Horizontal Knockout Gap for Piercing Arrows -->
-  <rect x="82" y="449.5" width="1607" height="25" fill="#FFFFFF"/>
+  <defs>
+    <mask id="jmsArrowGap">
+      <rect x="0" y="0" width="1774" height="887" fill="#FFFFFF"/>
+      <rect x="82" y="449.5" width="1607" height="25" fill="#000000"/>
+    </mask>
+  </defs>
+  <!-- Hollow Outer Royal Navy Oval & Inner Forest Green Oval with Transparent Arrow Cutout -->
+  <g mask="url(#jmsArrowGap)" fill="none">
+    <ellipse cx="885.5" cy="407.5" rx="778.75" ry="363.50" stroke="#011078" stroke-width="27.8"/>
+    <ellipse cx="885.5" cy="407.5" rx="730.25" ry="316.00" stroke="#057626" stroke-width="27.8"/>
+  </g>
   <!-- Main Horizontal Forest Green Shaft -->
   <rect x="188" y="456" width="1394" height="12" fill="#057626"/>
   <!-- Exact Piercing Left & Right Navy Arrowheads & Shafts -->

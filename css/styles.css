@@ -402,9 +402,10 @@ h1, h2, h3, h4, h5 {
 
 .brand-logo--light .brand-logo__img {
   height: 56px;
-  background-color: var(--white);
-  padding: 4px 10px;
-  border-radius: 999px;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.75)) drop-shadow(0 0 2px rgba(255, 255, 255, 0.35));
 }
 
 .brand-logo__text {

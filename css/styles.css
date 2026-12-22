@@ -400,8 +400,15 @@ h1, h2, h3, h4, h5 {
   height: 44px;
 }
 
+.brand-logo--light .brand-logo__mark {
+  background-color: var(--white);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
 .brand-logo--light .brand-logo__img {
-  height: 56px;
+  height: 46px;
   background-color: transparent;
   padding: 0;
   border-radius: 0;

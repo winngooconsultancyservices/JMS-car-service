@@ -451,7 +451,7 @@
     window.matchMedia('(hover: none) and (pointer: coarse)').matches || window.innerWidth <= 920;
 
   const INTERACTIVE_SELECTOR =
-    'a, button, input, select, textarea, label, option, summary, iframe, [role="button"], [data-open-booking], [data-faq-trigger], .ignition-root, .ign-key, .ign-horn, .ign-btn';
+    'a, button, input, select, textarea, label, option, summary, iframe, [role="button"], [data-open-booking], [data-faq-trigger]';
 
   document.addEventListener('click', (e) => {
     if (!isTouchOrMobile()) return;

@@ -1016,14 +1016,14 @@ h1, h2, h3, h4, h5 {
 .about-hero__visual--edge img {
   position: absolute;
   right: calc((100vw - min(100vw, var(--container-max))) / -2 - var(--container-pad));
-  top: 50%;
+  top: 52%;
   transform: translateY(-50%);
-  width: clamp(420px, 46vw, 680px);
+  width: clamp(400px, 43.5vw, 640px);
   max-width: none;
   height: auto;
   object-fit: contain;
   display: block;
-  filter: drop-shadow(0 22px 36px rgba(4, 12, 28, 0.5));
+  filter: drop-shadow(0 28px 36px rgba(3, 10, 26, 0.62));
 }
 
 .about-hero__visual--quote {

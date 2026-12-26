@@ -1101,6 +1101,60 @@ h1, h2, h3, h4, h5 {
   display: block;
 }
 
+.about-hero__visual--srt {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding-left: clamp(1.75rem, 4.5vw, 4rem);
+}
+
+.drive-safe-artwork--compact {
+  transform: rotate(-8deg);
+  margin-bottom: -0.25rem;
+}
+
+.drive-safe-artwork--compact .drive-safe-artwork__lead {
+  font-size: clamp(2.15rem, 3.3vw, 2.95rem);
+}
+
+.drive-safe-artwork--compact .drive-safe-artwork__sub {
+  font-size: clamp(1.75rem, 2.7vw, 2.4rem);
+}
+
+.drive-safe-artwork--compact .drive-safe-artwork__swoosh {
+  width: clamp(175px, 20vw, 245px);
+  margin-top: 0.2rem;
+}
+
+.about-hero__srt-car {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+}
+
+.about-hero__srt-car::after {
+  content: '';
+  position: absolute;
+  left: 8%;
+  right: 6%;
+  bottom: 4px;
+  height: 24px;
+  background: radial-gradient(ellipse at center, rgba(2, 8, 22, 0.72) 0%, rgba(2, 8, 22, 0) 72%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.about-hero__srt-car img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 26px rgba(3, 10, 26, 0.55));
+}
+
 .about-hero__pill {
   position: absolute;
   z-index: 3;

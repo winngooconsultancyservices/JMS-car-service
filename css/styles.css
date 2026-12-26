@@ -2652,6 +2652,8 @@ textarea.form-control {
 
 .footer-socials {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 0.65rem;
   margin-top: 1.4rem;
 }
@@ -2666,13 +2668,40 @@ textarea.form-control {
   align-items: center;
   justify-content: center;
   color: var(--white);
-  transition: all var(--transition);
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition), box-shadow var(--transition), filter var(--transition);
 }
 
 .footer-social:hover {
   background-color: var(--teal);
   border-color: var(--teal);
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+}
+
+.footer-social--facebook {
+  background-color: #1877F2;
+  border-color: #1877F2;
+  color: var(--white);
+}
+
+.footer-social--facebook:hover {
+  background-color: #1877F2;
+  border-color: #4596FF;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 18px rgba(24, 119, 242, 0.42);
+}
+
+.footer-social--instagram {
+  background: linear-gradient(135deg, #F58529 0%, #DD2A7B 52%, #8134AF 100%);
+  border-color: transparent;
+  color: var(--white);
+}
+
+.footer-social--instagram:hover {
+  background: linear-gradient(135deg, #F58529 0%, #DD2A7B 52%, #8134AF 100%);
+  border-color: rgba(255, 255, 255, 0.35);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 18px rgba(221, 42, 123, 0.42);
+  filter: brightness(1.06);
 }
 
 .footer-social svg {

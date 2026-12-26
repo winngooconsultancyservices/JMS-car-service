@@ -931,6 +931,29 @@ h1, h2, h3, h4, h5 {
   border-bottom: 1px solid var(--border-grey);
 }
 
+.about-hero--fullbg {
+  background-color: #0F234A;
+}
+
+.about-hero__photo-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 63%;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.about-hero__photo-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
 .about-hero--showcase {
   background: linear-gradient(135deg, #173163 0%, #0F234A 55%, #0A1936 100%);
 }
@@ -1207,11 +1230,13 @@ h1, h2, h3, h4, h5 {
     min-height: auto;
   }
 
-  .about-hero--showcase {
+  .about-hero--showcase,
+  .about-hero--fullbg {
     background: var(--white);
   }
 
   .about-hero__car-bg,
+  .about-hero__photo-right,
   .about-hero__curve {
     display: none;
   }

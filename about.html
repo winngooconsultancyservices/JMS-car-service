@@ -6,7 +6,7 @@
   <title>About Us | JMS Car Service – Palavakkam, Chennai</title>
   <meta name="description" content="Learn about JMS Car Service in Palavakkam, Chennai — our story, workshop standards, multi-brand expertise, and commitment to honest, high-precision automobile care.">
   <link rel="icon" type="image/svg+xml" href="assets/images/jms-logo.svg?v=3">
-  <link rel="stylesheet" href="css/styles.css?v=18">
+  <link rel="stylesheet" href="css/styles.css?v=19">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Kaushan+Script&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -83,16 +83,13 @@
 
   <main>
     <!-- Page Hero (Curved Split Showcase) -->
-    <section class="about-hero">
-      <svg class="about-hero__curve" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="aboutHeroCurveFill" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#173163"/>
-            <stop offset="55%" stop-color="#0F234A"/>
-            <stop offset="100%" stop-color="#0A1936"/>
-          </linearGradient>
-        </defs>
-        <path d="M515,0 C552,175 496,410 375,600 L1000,600 L1000,0 Z" fill="url(#aboutHeroCurveFill)"/>
+    <section class="about-hero about-hero--fullbg">
+      <div class="about-hero__photo-right" aria-hidden="false">
+        <img src="assets/images/about-challenger-bg.jpg" alt="Drive safe... We care for your car — Dodge Challenger SRT on open highway" loading="eager">
+      </div>
+
+      <svg class="about-hero__curve about-hero__curve--left-mask" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,0 L520,0 C556,175 504,415 395,600 L0,600 Z" fill="#FFFFFF"/>
       </svg>
 
       <div class="container about-hero__grid">
@@ -111,20 +108,6 @@
               Contact Us
               <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
-          </div>
-        </div>
-
-        <div class="about-hero__visual about-hero__visual--srt">
-          <div class="drive-safe-artwork drive-safe-artwork--compact" aria-label="Drive safe... We care for your car">
-            <span class="drive-safe-artwork__lead">Drive safe...</span>
-            <span class="drive-safe-artwork__sub">We care for</span>
-            <span class="drive-safe-artwork__sub">your car</span>
-            <svg class="drive-safe-artwork__swoosh" viewBox="0 0 420 58" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M12 48 C118 16, 268 4, 410 12 C276 18, 134 32, 24 54 C14 56, 6 50, 12 48 Z" fill="#F5C724"/>
-            </svg>
-          </div>
-          <div class="about-hero__srt-car">
-            <img src="assets/images/about-challenger-srt.png" alt="Gunmetal Dodge Challenger SRT representing JMS Car Service performance and care" loading="eager">
           </div>
         </div>
       </div>

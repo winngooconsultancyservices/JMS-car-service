@@ -931,6 +931,35 @@ h1, h2, h3, h4, h5 {
   border-bottom: 1px solid var(--border-grey);
 }
 
+.about-hero--showcase {
+  background: linear-gradient(135deg, #173163 0%, #0F234A 55%, #0A1936 100%);
+}
+
+.about-hero__car-bg {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  width: 60%;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  pointer-events: none;
+}
+
+.about-hero__car-bg img {
+  height: 94%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: right bottom;
+  display: block;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 7%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 7%);
+  filter: drop-shadow(0 -8px 24px rgba(3, 10, 26, 0.45));
+}
+
 .about-hero__curve {
   position: absolute;
   inset: 0;
@@ -940,9 +969,13 @@ h1, h2, h3, h4, h5 {
   pointer-events: none;
 }
 
+.about-hero__curve--left-mask {
+  z-index: 2;
+}
+
 .about-hero__grid {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   display: grid;
   grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
   align-items: center;
@@ -1120,6 +1153,11 @@ h1, h2, h3, h4, h5 {
     min-height: auto;
   }
 
+  .about-hero--showcase {
+    background: var(--white);
+  }
+
+  .about-hero__car-bg,
   .about-hero__curve {
     display: none;
   }

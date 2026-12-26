@@ -6,7 +6,7 @@
   <title>About Us | JMS Car Service – Palavakkam, Chennai</title>
   <meta name="description" content="Learn about JMS Car Service in Palavakkam, Chennai — our story, workshop standards, multi-brand expertise, and commitment to honest, high-precision automobile care.">
   <link rel="icon" type="image/svg+xml" href="assets/images/jms-logo.svg?v=3">
-  <link rel="stylesheet" href="css/styles.css?v=16">
+  <link rel="stylesheet" href="css/styles.css?v=17">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Kaushan+Script&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -83,16 +83,13 @@
 
   <main>
     <!-- Page Hero (Curved Split Showcase) -->
-    <section class="about-hero">
-      <svg class="about-hero__curve" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="aboutHeroCurveFill" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#173163"/>
-            <stop offset="55%" stop-color="#0F234A"/>
-            <stop offset="100%" stop-color="#0A1936"/>
-          </linearGradient>
-        </defs>
-        <path d="M535,0 C575,175 515,410 385,600 L1000,600 L1000,0 Z" fill="url(#aboutHeroCurveFill)"/>
+    <section class="about-hero about-hero--showcase">
+      <div class="about-hero__car-bg" aria-hidden="false">
+        <img src="assets/images/about-mercedes-280c.png" alt="Classic pearl-white Mercedes-Benz 280 C with Drive safe... We care for your car message" loading="eager">
+      </div>
+
+      <svg class="about-hero__curve about-hero__curve--left-mask" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,0 L540,0 C575,180 545,415 475,600 L0,600 Z" fill="#FFFFFF"/>
       </svg>
 
       <div class="container about-hero__grid">
@@ -112,10 +109,6 @@
               <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </div>
-        </div>
-
-        <div class="about-hero__visual about-hero__visual--edge">
-          <img src="assets/images/about-classic-mercedes.png" alt="Classic champagne-gold Mercedes-Benz 250 C representing JMS Car Service heritage and precision care" loading="eager">
         </div>
       </div>
     </section>

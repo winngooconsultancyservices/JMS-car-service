@@ -1026,6 +1026,21 @@ h1, h2, h3, h4, h5 {
   filter: drop-shadow(0 22px 36px rgba(4, 12, 28, 0.5));
 }
 
+.about-hero__visual--card {
+  justify-content: center;
+  padding-left: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.about-hero__visual--card img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-lg);
+  border: 2px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 24px 52px rgba(4, 12, 28, 0.52);
+}
+
 .about-hero__pill {
   position: absolute;
   z-index: 3;

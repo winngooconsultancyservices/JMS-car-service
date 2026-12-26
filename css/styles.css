@@ -1026,20 +1026,46 @@ h1, h2, h3, h4, h5 {
   filter: drop-shadow(0 22px 36px rgba(4, 12, 28, 0.5));
 }
 
-.about-hero__visual--card {
+.about-hero__visual--quote {
   justify-content: center;
-  padding-left: clamp(1.5rem, 4vw, 3.5rem);
+  padding-left: clamp(2rem, 5vw, 4.5rem);
 }
 
-.about-hero__visual--card img {
-  width: 100%;
-  max-width: 470px;
+.drive-safe-artwork {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transform: rotate(-10deg);
+  filter: drop-shadow(0 6px 16px rgba(3, 11, 30, 0.45));
+  user-select: none;
+}
+
+.drive-safe-artwork__lead {
+  font-family: 'Kaushan Script', cursive;
+  font-size: clamp(3rem, 4.8vw, 4.35rem);
+  font-weight: 400;
+  line-height: 1.08;
+  color: var(--white);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.drive-safe-artwork__sub {
+  font-family: 'Kaushan Script', cursive;
+  font-size: clamp(2.45rem, 3.9vw, 3.55rem);
+  font-weight: 400;
+  line-height: 1.08;
+  color: #F5C724;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.drive-safe-artwork__swoosh {
+  width: clamp(240px, 28vw, 340px);
   height: auto;
+  margin-top: 0.35rem;
   display: block;
-  background: transparent;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
 }
 
 .about-hero__pill {

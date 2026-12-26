@@ -1033,12 +1033,13 @@ h1, h2, h3, h4, h5 {
 
 .about-hero__visual--card img {
   width: 100%;
-  max-width: 500px;
+  max-width: 470px;
   height: auto;
   display: block;
-  border-radius: var(--radius-lg);
-  border: 2px solid rgba(255, 255, 255, 0.16);
-  box-shadow: 0 24px 52px rgba(4, 12, 28, 0.52);
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .about-hero__pill {

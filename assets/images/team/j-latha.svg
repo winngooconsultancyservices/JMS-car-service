@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" width="400" height="380" role="img" aria-label="Managing Director placeholder portrait">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173163"/>
+      <stop offset="58%" stop-color="#0F234A"/>
+      <stop offset="100%" stop-color="#0A1936"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#087F80" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#087F80" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="380" fill="url(#bg)"/>
+  <rect width="400" height="380" fill="url(#glow)"/>
+  <circle cx="200" cy="148" r="76" fill="none" stroke="#3DD5D6" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="200" cy="148" r="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <!-- Refined Executive Portrait Silhouette -->
+    <circle cx="200" cy="148" r="52" fill="#E6F3F3" fill-opacity="0.92"/>
+    <path d="M148 148 C148 108, 170 88, 200 88 C230 88, 252 108, 252 148 C252 172, 246 196, 236 206 C240 192, 242 172, 240 154 C236 126, 222 114, 200 114 C178 114, 164 126, 160 154 C158 172, 160 192, 164 206 C154 196, 148 172, 148 148 Z" fill="#173163" fill-opacity="0.38"/>
+    <path d="M88 380 C94 294, 138 250, 200 250 C262 250, 306 294, 312 380 Z" fill="#E6F3F3" fill-opacity="0.92"/>
+    <path d="M174 252 L200 296 L226 252" fill="none" stroke="#087F80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="24" width="52" height="28" rx="6" fill="#087F80" fill-opacity="0.92"/>
+  <text x="54" y="43" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#FFFFFF">JL</text>
+</svg>

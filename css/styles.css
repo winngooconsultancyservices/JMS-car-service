@@ -2188,6 +2188,119 @@ h1, h2, h3, h4, h5 {
   line-height: 1.7;
 }
 
+/* Leadership Team Section (About Us) */
+.leadership-section {
+  border-bottom: 1px solid var(--border-grey);
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.team-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-grey);
+  border-top: 3px solid var(--teal);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(8, 127, 128, 0.32);
+  border-top-color: var(--teal);
+}
+
+.team-card__media {
+  position: relative;
+  aspect-ratio: 1 / 0.95;
+  overflow: hidden;
+  background-color: var(--black);
+}
+
+.team-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.team-card:hover .team-card__media img {
+  transform: scale(1.04);
+}
+
+.team-card__body {
+  padding: 1.25rem 1.1rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-align: center;
+}
+
+.team-card__name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.25;
+  margin-bottom: 0.35rem;
+}
+
+.team-card__role {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--teal);
+  line-height: 1.35;
+  min-height: 2.7em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--light-grey);
+}
+
+.team-card__desc {
+  font-size: 0.86rem;
+  color: var(--dark-grey);
+  line-height: 1.62;
+  margin: 0;
+}
+
+@media (max-width: 1140px) {
+  .leadership-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.35rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .leadership-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .leadership-grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin-inline: auto;
+  }
+}
+
 /* ==========================================================================
    Services Page Specifics
    ========================================================================== */

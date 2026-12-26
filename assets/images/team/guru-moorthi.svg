@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" width="400" height="380" role="img" aria-label="Service Manager placeholder portrait">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173163"/>
+      <stop offset="58%" stop-color="#0F234A"/>
+      <stop offset="100%" stop-color="#0A1936"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#087F80" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#087F80" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="380" fill="url(#bg)"/>
+  <rect width="400" height="380" fill="url(#glow)"/>
+  <circle cx="200" cy="148" r="76" fill="none" stroke="#3DD5D6" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="200" cy="148" r="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <!-- Refined Executive Portrait Silhouette -->
+    <circle cx="200" cy="146" r="52" fill="#E6F3F3" fill-opacity="0.92"/>
+    <path d="M84 380 C90 292, 134 248, 200 248 C266 248, 310 292, 316 380 Z" fill="#E6F3F3" fill-opacity="0.92"/>
+    <path d="M172 250 L200 292 L228 250" fill="none" stroke="#087F80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M200 292 L200 344" stroke="#087F80" stroke-width="4" stroke-linecap="round" stroke-opacity="0.65"/>
+  <rect x="28" y="24" width="52" height="28" rx="6" fill="#087F80" fill-opacity="0.92"/>
+  <text x="54" y="43" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#FFFFFF">GM</text>
+</svg>

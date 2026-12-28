@@ -2344,8 +2344,18 @@ h1, h2, h3, h4, h5 {
   object-position: center 10%;
 }
 
+.team-card__media--zoom img {
+  object-position: center 16%;
+  transform: scale(1.24);
+  transform-origin: center 38%;
+}
+
 .team-card:hover .team-card__media img {
   transform: scale(1.04);
+}
+
+.team-card:hover .team-card__media--zoom img {
+  transform: scale(1.29);
 }
 
 .team-card__body {

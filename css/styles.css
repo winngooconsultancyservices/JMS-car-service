@@ -17,8 +17,8 @@
   --black: #0F234A;
   --charcoal: #173163;
   --charcoal-light: #20407D;
-  --dark-grey: #475569;
-  --mid-grey: #64748B;
+  --dark-grey: #2A3446;
+  --mid-grey: #455368;
   --border-grey: #DDE3E3;
   --light-grey: #F4F6F6;
   --surface-grey: #ECEFEF;
@@ -143,7 +143,7 @@ h1, h2, h3, h4, h5 {
 }
 
 .text-teal {
-  color: var(--teal);
+  color: var(--teal-dark);
 }
 
 .eyebrow {
@@ -155,7 +155,7 @@ h1, h2, h3, h4, h5 {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--teal-dark);
   margin-bottom: 0.9rem;
 }
 
@@ -478,7 +478,7 @@ h1, h2, h3, h4, h5 {
 }
 
 .nav-link.active {
-  color: var(--teal);
+  color: var(--teal-dark);
   font-weight: 600;
 }
 
@@ -2362,7 +2362,7 @@ h1, h2, h3, h4, h5 {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--teal-dark);
   line-height: 1.35;
   min-height: 2.7em;
   display: flex;

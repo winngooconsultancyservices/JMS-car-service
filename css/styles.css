@@ -931,6 +931,82 @@ h1, h2, h3, h4, h5 {
   border-bottom: 1px solid var(--border-grey);
 }
 
+.about-hero--banner {
+  background-color: var(--black);
+  min-height: clamp(620px, 80vh, 760px);
+  border-bottom: 3px solid var(--teal);
+}
+
+.about-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.about-hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 64% 52%;
+  display: block;
+}
+
+.about-hero--banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 20, 46, 0.82) 0%,
+      rgba(12, 28, 62, 0.6) 34%,
+      rgba(12, 28, 62, 0.14) 50%,
+      rgba(12, 28, 62, 0) 64%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(8, 20, 46, 0.2) 0%,
+      rgba(8, 20, 46, 0) 40%,
+      rgba(8, 20, 46, 0.18) 100%
+    );
+  pointer-events: none;
+}
+
+.about-hero--banner .about-hero__grid--banner {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.about-hero--banner .about-hero__content--banner {
+  max-width: 510px;
+}
+
+.about-hero--banner .about-hero__eyebrow--light {
+  color: #3DD5D6;
+}
+
+.about-hero--banner .about-hero__eyebrow--light::after {
+  background-color: #3DD5D6;
+}
+
+.about-hero--banner .about-hero__title--light {
+  color: var(--white);
+  text-shadow: 0 2px 18px rgba(4, 12, 30, 0.6);
+}
+
+.about-hero--banner .about-hero__title--light span {
+  color: #3DD5D6;
+}
+
+.about-hero--banner .about-hero__desc--light {
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 1px 12px rgba(4, 12, 30, 0.6);
+}
+
+.about-hero--banner .about-hero__desc--light strong {
+  color: var(--white);
+}
+
 .about-hero--fullbg {
   background-color: #0F234A;
   min-height: clamp(600px, 78vh, 740px);
@@ -1236,6 +1312,31 @@ h1, h2, h3, h4, h5 {
     background: var(--white);
   }
 
+  .about-hero--banner {
+    min-height: clamp(360px, 50vh, 440px);
+    align-items: center;
+  }
+
+  .about-hero--banner::before {
+    background: linear-gradient(
+      180deg,
+      rgba(8, 20, 46, 0.8) 0%,
+      rgba(12, 28, 62, 0.72) 55%,
+      rgba(8, 20, 46, 0.82) 100%
+    );
+  }
+
+  .about-hero--banner .about-hero__bg img {
+    object-position: 16% center;
+  }
+
+  .about-hero--banner .about-hero__content,
+  .about-hero--banner .about-hero__content--banner {
+    width: 100%;
+    max-width: 100%;
+    padding: 2.5rem var(--container-pad) 2.5rem;
+  }
+
   .about-hero__car-bg,
   .about-hero__photo-right,
   .about-hero__curve {
@@ -1243,7 +1344,7 @@ h1, h2, h3, h4, h5 {
   }
 
   .about-hero__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
     padding-block: 0;
     padding-inline: 0;
